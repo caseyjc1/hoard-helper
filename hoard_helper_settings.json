@@ -1,0 +1,31 @@
+{
+    "card_image_folder": "C:/Users/casey/Desktop/Hoard Helper/Card Images",
+    "card_background": "C:/Users/casey/Desktop/Hoard Helper/Templates/WODCAnc (3).png",
+    "card_output_dir": "C:/Users/casey/Desktop/Hoard Helper",
+    "card_profiles": {
+        "Standard": {
+            "margin_top": 50,
+            "line_spacing": 28,
+            "margin_bottom": 28,
+            "v_shift": 30,
+            "size_heading": 102,
+            "size_content": 60,
+            "size_date": 70,
+            "content_width": 735
+        },
+        "Default": {
+            "margin_top": 50,
+            "line_spacing": 28,
+            "margin_bottom": 28,
+            "v_shift": 30,
+            "size_heading": 102,
+            "size_content": 60,
+            "size_date": 70,
+            "content_width": 735
+        }
+    },
+    "current_card_profile": "Default",
+    "imgbb_key": "",
+    "compositor_bg": "",
+    "mm_px_ratio": 50.0
+}
